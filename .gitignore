@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (generated — run gen.py to reproduce)
+data/*.csv
+data/base_table.csv
+
+# Model outputs (generated — run pipeline to reproduce)
+outputs/*.csv
+outputs/*.png
+outputs/*.html
+outputs/*.pkl
+
+# Pickle / model artifacts
+*.pkl
+*.pickle
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

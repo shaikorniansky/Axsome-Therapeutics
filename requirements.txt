@@ -1,0 +1,11 @@
+pandas
+numpy
+xgboost
+scikit-learn
+pulp
+matplotlib
+seaborn
+faker
+scipy
+openpyxl
+jupyter
