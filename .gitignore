@@ -54,3 +54,6 @@ desktop.ini
 .pytest_cache/
 .coverage
 htmlcov/
+# Allow the published dashboard
+   !docs/
+   !docs/index.html
